@@ -1,3 +1,15 @@
+## 本网页服务已归档
+
+> [!IMPORTANT]
+>
+> 因为实在太多人用了，无法继续再公益维护如此庞大的课程需求…
+>
+> **请转用 [yatori-dev/yatori-xxt](https://github.com/yatori-dev/yatori-xxt) 项目，它将获得持续的维护和支持！** 
+>
+> 这是基于 [![yatori-go-console](https://img.shields.io/badge/yatori--go--console-v2.6.2--beta.14-blue?labelColor=555&logo=github)](https://github.com/yatori-dev/yatori-go-console/tree/v2.6.2-beta.14) 的下游分支，依旧仅提供学习通相关功能，且仍然免费使用。
+
+---
+
 # yatori-free
 
 一个在线 Web 服务的前端面板仓库，**仅含学习通**的相关功能
